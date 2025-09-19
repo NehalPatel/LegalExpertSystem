@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Expert System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Legal Expert System</h1>
+            <p>Navigate legal decisions with AI-powered reasoning</p>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <h2>Describe Your Legal Situation</h2>
+                <p>Enter relevant facts separated by commas (e.g., "theft, underage, value_under_500")</p>
+                <div class="search-container">
+                    <input type="text" id="legal-search" placeholder="Enter legal situation...">
+                    <button id="search-btn">Get Advice</button>
+                </div>
+            </section>
+
+            <section class="results-section" id="results-section">
+                <h2>Legal Analysis</h2>
+                <div id="loading" class="hidden">Analyzing legal situation...</div>
+                <div id="results-container">
+                    <div id="applicable-rules" class="result-box">
+                        <h3>Applicable Rules</h3>
+                        <ul id="rules-list"></ul>
+                    </div>
+                    <div id="legal-advice" class="result-box">
+                        <h3>Legal Advice</h3>
+                        <p id="advice-text">Enter a legal situation to receive advice.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="examples-section">
+                <h2>Example Situations</h2>
+                <div class="examples-container">
+                    <div class="example-card" onclick="fillExample('theft, value_under_500')">
+                        <h3>Petty Theft</h3>
+                        <p>theft, value_under_500</p>
+                    </div>
+                    <div class="example-card" onclick="fillExample('assault, weapon')">
+                        <h3>Aggravated Assault</h3>
+                        <p>assault, weapon</p>
+                    </div>
+                    <div class="example-card" onclick="fillExample('contract_breach, written_contract')">
+                        <h3>Contract Dispute</h3>
+                        <p>contract_breach, written_contract</p>
+                    </div>
+                    <div class="example-card" onclick="fillExample('divorce, children, shared_assets')">
+                        <h3>Divorce Case</h3>
+                        <p>divorce, children, shared_assets</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Legal Expert System &copy; 2023 - This system provides general information and not legal advice.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
