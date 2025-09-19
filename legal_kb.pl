@@ -1,5 +1,9 @@
 % Legal Expert System Knowledge Base
 
+% Define operators
+:- op(500, xfy, and).
+:- op(400, xfy, or).
+
 % Legal rule format: rule(Condition, Conclusion).
 % Conditions can be simple or compound (using and/or)
 
